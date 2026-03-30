@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Mock Dashboard</string>
+    <string name="subtitle">Test environment simulation tool</string>
+    <string name="media_section_title">Media Control</string>
+    <string name="media_section_subtitle">Audio playback simulation</string>
+    <string name="environment_section_title">Environment Sandbox</string>
+    <string name="environment_section_subtitle">Context configuration</string>
+    <string name="pick_audio">Upload MP3</string>
+    <string name="audio_title_hint">Enter audio title...</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="time_of_day">Time of Day</string>
+    <string name="weather">Weather</string>
+    <string name="traffic">Traffic</string>
+    <string name="language">Language</string>
+    <string name="no_audio_selected">No audio selected</string>
+    <string name="select_environment">Select environment</string>
+    <string name="album_art">Album Art</string>
+</resources>
